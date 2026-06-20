@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="NekoFighter — a tiny offline browser brawler prototype inspired by classic arena fighters."
+    />
+    <title>NekoFighter — Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <div>
+          <p class="eyebrow">Offline browser prototype</p>
+          <h1>NekoFighter</h1>
+        </div>
+        <button id="sound-button" class="quiet-button" type="button" aria-pressed="true">
+          Sound: on
+        </button>
+      </header>
+
+      <section class="game-frame" aria-label="NekoFighter game">
+        <canvas id="game" width="960" height="540" aria-label="Two-player cat fighting arena"></canvas>
+
+        <div id="menu" class="overlay">
+          <div class="panel">
+            <p class="kicker">Victoria Harbour · after dark</p>
+            <h2 id="menu-title">A tiny catfight has broken out.</h2>
+            <p id="menu-copy">
+              Two players, one keyboard, zero installation. First cat to win two rounds rules the harbour.
+            </p>
+            <button id="start-button" class="primary-button" type="button">Start local match</button>
+          </div>
+        </div>
+
+        <div id="pause-banner" class="pause-banner" hidden>Paused</div>
+        <p id="announcer" class="sr-only" aria-live="polite"></p>
+      </section>
+
+      <section class="controls" aria-label="Game controls">
+        <article>
+          <span class="player-dot player-one"></span>
+          <div>
+            <h2>Kowloon Claw</h2>
+            <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move · <kbd>F</kbd> scratch · <kbd>G</kbd> yarn · <kbd>H</kbd> guard</p>
+          </div>
+        </article>
+        <article>
+          <span class="player-dot player-two"></span>
+          <div>
+            <h2>Harbour Paw</h2>
+            <p>Arrow keys move · <kbd>J</kbd> scratch · <kbd>K</kbd> yarn · <kbd>L</kbd> guard</p>
+          </div>
+        </article>
+      </section>
+
+      <footer>
+        <p><kbd>Esc</kbd> pause · <kbd>R</kbd> restart match</p>
+        <p>Original placeholder art is drawn live by the game—no external assets or connection required.</p>
+      </footer>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
